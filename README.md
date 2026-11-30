@@ -70,11 +70,11 @@ What I'm learning is that **perfect is a direction, not a finish line**. So I sh
 
 ## 🧪 Projects
 
-| Project | What it is | Context |
+| Project | What it is | Links |
 |---|---|---|
+| **Good Enough** ⏱️ | A focus timer for perfectionists: fixed sessions, a limited budget of extra time for "one more step", and breaks that grow with your work. Built with TypeScript, with unit tests and CI. | [Live](https://shirazmk.github.io/good-enough) · [Code](https://github.com/ShirazMK/good-enough) |
 | **Online Rommé** 🃏 | A multiplayer online Rommé card game where players can configure the game's features and rules before playing | University team project (Praktikum) at TU Braunschweig. The code is private. |
-| **Portfolio Website** 🌐 | My personal site, built from scratch with HTML, CSS & TypeScript | 🛠️ In progress |
-
+| **Portfolio Website** 🌐 | My personal site, built from scratch with HTML, CSS and TypeScript | 🛠️ Coming soon |
 ---
 
 ## 📈 GitHub Stats
